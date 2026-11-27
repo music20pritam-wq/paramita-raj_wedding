@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paramita Mondal &amp; Raj Ghosh | শুভ বিবাহ • 26 January 2027</title>
+
+  <!-- Google Fonts: Royal English + Sacred Bengali -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Galada&family=Montserrat:wght@300;400;500;600&family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ================= LEFT-RIGHT ROYAL VELVET CURTAIN OVERLAY ================= -->
+  <div id="curtainOverlay" class="curtain-overlay" role="dialog" aria-label="Wedding Invitation Curtain">
+    <div class="curtain-panel curtain-left">
+      <div class="curtain-gold-border"></div>
+    </div>
+
+    <div class="curtain-panel curtain-right">
+      <div class="curtain-gold-border"></div>
+    </div>
+
+    <button id="openCurtainBtn" class="curtain-seal-btn" type="button" aria-label="Tap to open invitation and play wedding song">
+      <span class="seal-ring seal-ring-outer"></span>
+      <span class="seal-ring seal-ring-inner"></span>
+      <span class="seal-content">
+        <span class="seal-bengali">শুভ বিবাহ</span>
+        <span class="seal-initials">P &amp; R</span>
+        <span class="seal-cta">Tap to Open</span>
+        <span class="seal-subcta">আমন্ত্রণপত্র খুলুন</span>
+      </span>
+    </button>
+  </div>
+
+  <!-- ================= FLOATING PETALS & GOLDEN SPARKLES CANVAS ================= -->
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+
+  <!-- ================= UPLOADED SONG ELEMENT ================= -->
+  <audio
+    id="weddingSongPlayer"
+    preload="auto"
+    loop
+    playsinline
+  >
+    <source src="wedding_song.mp4" type="audio/mp4" />
+    <source src="wedding_song.mp4" type="audio/wav" />
+  </audio>
+
+  <!-- ================= TOP AUSPICIOUS HEADER BAR ================= -->
+  <header class="top-auspicious-bar">
+    <div class="container top-bar-inner">
+      <span class="auspicious-mark bengali-text">॥ শ্রী শ্রী প্রজাপতয়ে নমঃ ॥</span>
+      <span class="auspicious-divider">✦</span>
+      <span class="auspicious-date bengali-text">শুভ বিবাহ • ২৬শে জানুয়ারি, ২০২৭</span>
+    </div>
+  </header>
+
+  <!-- ================= MAIN INVITATION CONTENT ================= -->
+  <main id="invitationMain" class="invitation-main">
+    <!-- ========== HERO SECTION (FIRST NAMES ONLY: PARAMITA & RAJ) ========== -->
+    <section class="hero-section reveal-section" id="hero">
+      <div class="hero-mandala-bg" aria-hidden="true">
+        <svg viewBox="0 0 600 600" class="mandala-svg">
+          <g fill="none" stroke="currentColor" stroke-width="1">
+            <circle cx="300" cy="300" r="285" stroke-dasharray="6 8" />
+            <circle cx="300" cy="300" r="250" />
+            <circle cx="300" cy="300" r="205" stroke-dasharray="3 6" />
+            <circle cx="300" cy="300" r="160" />
+            <circle cx="300" cy="300" r="110" />
+            <polygon points="300,45 355,245 555,300 355,355 300,555 245,355 45,300 245,245" />
+            <polygon points="300,95 338,262 505,300 338,338 300,505 262,338 95,300 262,262" />
+            <circle cx="300" cy="300" r="55" />
+          </g>
+        </svg>
+      </div>
+
+      <div class="container hero-card reveal-stagger">
+        <div class="corner-ornament top-left" aria-hidden="true">❧</div>
+        <div class="corner-ornament top-right" aria-hidden="true">❧</div>
+        <div class="corner-ornament bottom-left" aria-hidden="true">❧</div>
+        <div class="corner-ornament bottom-right" aria-hidden="true">❧</div>
+
+        <p class="hero-blessing bengali-text">শুভ পরিণয় • সপরিবারে সাদর আমন্ত্রণ</p>
+        <p class="hero-kicker">TOGETHER WITH THEIR FAMILIES</p>
+
+        <h1 class="couple-first-names">
+          <span class="name-paramita">Paramita</span>
+          
+        </h1>
+        <h1 class="couple-first-names">
+          <span class="ampersand-gold">&amp;</span>
+        </h1>
+        <h1 class="couple-first-names">
+          <span class="name-raj">Raj</span>
+        </h1>
+
+        <p class="couple-bengali-first bengali-text">পারমিতা &amp; রাজ</p>
+
+        <div class="ornate-divider">
+          <span class="line"></span>
+          <span class="diamond">❖</span>
+          <span class="line"></span>
+        </div>
+
+        <p class="hero-invite-copy">
+          Request the honour of your gracious presence and blessings as they unite in sacred matrimony
+        </p>
+        <p class="hero-invite-bengali bengali-text">
+          তাঁদের পবিত্র শুভ পরিণয় অনুষ্ঠানে আপনার ও আপনার পরিবারের শুভ উপস্থিতি এবং আশীর্বাদ একান্ত কাম্য।
+        </p>
+
+        <div class="hero-date-badge">
+          <span class="date-en">26 JANUARY 2027</span>
+          <span class="date-sep">•</span>
+          <span class="date-bn bengali-text">২৬শে জানুয়ারি, ২০২৭ (মঙ্গলবার)</span>
+        </div>
+
+        <!-- ========== LIVE WEDDING COUNTDOWN ========== -->
+        <div class="countdown-wrapper" aria-label="Wedding Countdown to 26 January 2027">
+          <p class="countdown-label">
+            <span>COUNTDOWN TO THE WEDDING</span>
+            <span class="bengali-text">• শুভ মুহূর্তের প্রতীক্ষায়</span>
+          </p>
+          <div class="countdown-grid" id="countdownGrid">
+            <div class="count-box">
+              <span class="count-num" id="days">63</span>
+              <span class="count-unit">Days</span>
+              <span class="count-bn bengali-text">দিন</span>
+            </div>
+            <div class="count-box">
+              <span class="count-num" id="hours">00</span>
+              <span class="count-unit">Hours</span>
+              <span class="count-bn bengali-text">ঘণ্টা</span>
+            </div>
+            <div class="count-box">
+              <span class="count-num" id="minutes">00</span>
+              <span class="count-unit">Minutes</span>
+              <span class="count-bn bengali-text">মিনিট</span>
+            </div>
+            <div class="count-box">
+              <span class="count-num" id="seconds">00</span>
+              <span class="count-unit">Seconds</span>
+              <span class="count-bn bengali-text">সেকেন্ড</span>
+            </div>
+          </div>
+          <p class="countdown-status bengali-text" id="countdownStatus"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SACRED BENGALI WEDDING MANTRA SECTION ========== -->
+    <section class="mantra-section reveal-section" id="mantra">
+      <div class="container">
+        <div class="mantra-plaque reveal-stagger">
+          
+
+          <blockquote class="mantra-sanskrit bengali-text">
+            “ যদিদং হৃদয়ং মম, তদস্তু হৃদয়ং তব ”
+          </blockquote>
+
+            <p class="meaning-en">
+               “May this heart of mine be yours, and may that heart of yours be mine — united in eternal love, harmony, and devotion.”
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 3-CARD CEREMONY DETAILS SECTION ========== -->
+    <section class="ceremonies-section reveal-section" id="ceremonies">
+      <div class="container">
+        <div class="section-heading reveal-stagger">
+          <p class="section-kicker bengali-text">মঙ্গল উৎসবের সময়সূচি</p>
+          <h2 class="section-title">Auspicious Celebrations</h2>
+          <p class="section-subtitle bengali-text">
+            <strong>পারমিতা মন্ডল </strong> ও <strong>রাজ ঘোষ</strong>-এর শুভ বিবাহ উপলক্ষে আয়োজিত অনুষ্ঠানসমূহ
+          </p>
+        </div>
+
+        <div class="events-grid">
+          <!-- Card 1: DAY 01 • MEHENDI & SANGEET -->
+          <article class="event-card card-mehendi-sangeet reveal-stagger">
+            <div class="event-badge">DAY 01 • MEHENDI &amp; SANGEET</div>
+            <h3 class="event-title">Mehendi &amp; Sangeet</h3>
+            <p class="event-title-bn bengali-text">মেহেন্দি ও সঙ্গীত সন্ধ্যা</p>
+
+            <div class="event-date-box">
+              <span class="ev-date">25 January 2027 • 7 PM</span>
+              <span class="ev-date-bn bengali-text">২৫শে জানুয়ারি, ২০২৭ • সোমবার ৭ PM</span>
+            </div>
+
+            <p class="event-desc"><b>
+              An evening filled with fragrant henna artistry, joyous melodies, traditional folk rhythms, and warm family festivities celebrating the union ahead.
+            </b></p>
+            <p class="event-desc-bn bengali-text">
+              মেহেন্দির রঙে, গানের সুরে আর আনন্দের ছোঁয়ায় মুখরিত এক মধুময় সন্ধ্যা—আসন্ন শুভ পরিণয়ের আনন্দে সকলের হাসি ও আশীর্বাদে ভরে উঠুক অঙ্গন।
+            </p>
+          </article>
+
+          <!-- Card 2: DAY 02 • HALDI MORNING 10AM -->
+          <article class="event-card card-haldi reveal-stagger">
+            <div class="event-ribbon bengali-text">হলুদ ছোঁয়া • HALDI CEREMONY</div>
+            <div class="event-badge">DAY 02 • HALDI MORNING 10AM</div>
+
+            <h3 class="event-title">Haldi Ceremony</h3>
+            <p class="event-title-bn bengali-text">শুভ হলুদ অনুষ্ঠান (সকাল ১০টা)</p>
+
+            <div class="event-date-box event-date-haldi">
+              <span class="ev-date">26 January 2027 • 10 AM</span>
+              <span class="ev-date-bn bengali-text">২৬শে জানুয়ারি, ২০২৭ • মঙ্গলবার সকাল ১০টা</span>
+            </div>
+
+            <p class="event-desc"><b>
+              A radiant morning of turmeric blessings, joyful laughter, auspicious chants, and golden warmth welcoming the wedding day.
+            </b></p>
+            <p class="event-desc-bn bengali-text">
+              কাঁচা হলুদের সোনালি আভায়, মঙ্গলধ্বনি আর হাসি-আনন্দে ভরপুর এক পবিত্র সকাল—শুভ বিবাহের মহেন্দ্রক্ষণের আগে স্নেহ ও আশীর্বাদের ছোঁয়া।
+            </p>
+          </article>
+
+          <!-- Card 3: DAY 02 • SUBHO BIBABO 7PM (Paramita Mondal & Raj Ghosh) -->
+          <article class="event-card card-subho-bibaho reveal-stagger">
+            <div class="event-ribbon bengali-text">শুভ বিবাহ • WEDDING DAY</div>
+            <div class="event-badge">DAY 02 • SUBHO BIBABO 7PM</div>
+
+            <h3 class="event-couple-full">Paramita Mondal &amp; Raj Ghosh</h3>
+            <p class="event-couple-full-bn bengali-text">পারমিতা মন্ডল ও রাজ ঘোষ</p>
+
+            <h4 class="event-title">Subho Bibaho</h4>
+            <p class="event-title-bn bengali-text">শুভ বিবাহ ও আশীর্বাদ অনুষ্ঠান (সন্ধ্যা ৭টা)</p>
+
+            <div class="event-date-box event-date-gold">
+              <span class="ev-date">26 January 2027 (26/01/2027) • 7 PM</span>
+              <span class="ev-date-bn bengali-text">২৬শে জানুয়ারি, ২০২৭ • মঙ্গলবার সন্ধ্যা ৭টা</span>
+            </div>
+
+            <p class="event-desc">
+              Witness the sacred wedding vows, auspicious rituals, and joyous blessings as <strong>Paramita Mondal</strong> and <strong>Raj Ghosh</strong> begin their lifelong journey together.
+            </p>
+            <p class="event-desc-bn bengali-text">
+              <strong>পারমিতা মন্ডল</strong> ও <strong>রাজ ঘোষ</strong>-এর পবিত্র বিবাহ বন্ধন ও মাঙ্গলিক মুহূর্তের সাক্ষী হতে এবং নবদম্পতিকে আশীর্বাদ জানাতে আপনাদের সাদর আমন্ত্রণ।
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== VENUE & GOOGLE MAP SECTION ========== -->
+    <section class="venue-section reveal-section" id="venue">
+      <div class="container">
+        <div class="venue-card reveal-stagger">
+          <h2 class="section-title">Wedding Venue</h2>
+
+          <h4 class="venue-home-title">At Our Home</h4>
+          <p class="venue-home-bn bengali-text">আমাদের নিজস্ব বাসভবনে</p>
+
+          <p class="venue-address">
+            Kanturi, Jiwe, Sainthia, Birbhum
+          </p>
+          <p class="venue-address-bn bengali-text">
+            কাঁতুরী, জিউই, সাঁইথিয়া, বীরভূম, পশ্চিমবঙ্গ
+          </p>
+
+          <p class="venue-note bengali-text">
+            মানচিত্রের লিঙ্কে ক্লিক করে সহজেই আমাদের ঠিকানায় পৌঁছে যান।
+          </p>
+
+          <a
+            href="https://maps.app.goo.gl/zuHunAkn6VysahJ46"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="map-btn"
+          >
+            <span class="map-pin" aria-hidden="true">📍</span>
+            <span>Click to Open Google Map</span>
+            <span class="map-btn-bn bengali-text">(গুগল ম্যাপ দেখুন)</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-blessing bengali-text">সপরিবারে আপনার সাদর আমন্ত্রণ রইল </p>
+      <p class="footer-couple">Paramita Mondal &amp; Raj Ghosh</p>
+      <p class="footer-copyright">© Pritam Mondal</p>
+    </div>
+  </footer>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
